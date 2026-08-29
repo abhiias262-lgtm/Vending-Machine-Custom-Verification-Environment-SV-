@@ -1,0 +1,10 @@
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "E:/verilog_project/systemverilog/controller_vend_verification/vending_machine/vending_machine.srcs/sim_1/new/controller_if.sv" into library xil_defaultlib
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "E:/verilog_project/systemverilog/controller_vend_verification/vending_machine/vending_machine.srcs/sim_1/new/transaction.sv" into library xil_defaultlib
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "E:/verilog_project/systemverilog/controller_vend_verification/vending_machine/vending_machine.srcs/sim_1/new/driver.sv" into library xil_defaultlib
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "E:/verilog_project/systemverilog/controller_vend_verification/vending_machine/vending_machine.srcs/sim_1/new/generator.sv" into library xil_defaultlib
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "E:/verilog_project/systemverilog/controller_vend_verification/vending_machine/vending_machine.srcs/sim_1/new/monitor.sv" into library xil_defaultlib
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "E:/verilog_project/systemverilog/controller_vend_verification/vending_machine/vending_machine.srcs/sim_1/new/scoreboard.sv" into library xil_defaultlib
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "E:/verilog_project/systemverilog/controller_vend_verification/vending_machine/vending_machine.srcs/sim_1/new/environment.sv" into library xil_defaultlib
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "E:/verilog_project/systemverilog/controller_vend_verification/vending_machine/vending_machine.srcs/sim_1/new/my_test.sv" into library xil_defaultlib
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "E:/verilog_project/systemverilog/controller_vend_verification/vending_machine/vending_machine.srcs/sim_1/new/testbench_top.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module testbench_top
